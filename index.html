@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160911">
+<title>Para Gessica ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ background:radial-gradient(ellipse at top,#552039 0%,#210e19 45%,#10080e 100%);
+ color:#f9e9e5;
+ font-family:Georgia,serif;
+ display:flex;align-items:center;justify-content:center;
+ padding:22px;overflow-x:hidden;
+}
+#particles{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.heart{
+ position:absolute;bottom:-30px;
+ color:#d99aab;opacity:.65;
+ animation:float linear infinite;
+}
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.container{
+ width:100%;max-width:620px;
+ text-align:center;position:relative;z-index:2;
+ padding:30px 22px;
+ border:1px solid #bd8a6b66;
+ border-radius:22px;
+ background:#170c13dd;
+ box-shadow:0 0 60px #0009,0 0 35px #9c425522;
+}
+.rose{font-size:48px;filter:drop-shadow(0 0 15px #e7a4b5)}
+h1{font-size:clamp(30px,8vw,44px);color:#f0c99c;margin:12px 0}
+.subtitle{color:#d9b5bc;line-height:1.7}
+.date{color:#e5b98e;letter-spacing:3px;font-size:12px;margin:22px 0}
+button{
+ border:1px solid #d7ad88;background:linear-gradient(135deg,#9c5269,#57243d);
+ color:white;padding:15px 25px;border-radius:30px;
+ font-size:15px;font-family:Georgia;cursor:pointer;
+ box-shadow:0 5px 25px #0005;
+}
+button:active{transform:scale(.97)}
+button.secondary{
+ background:transparent;padding:10px 20px;font-size:13px;color:#efc89e;
+}
+input[type=text]{
+ width:100%;max-width:340px;
+ padding:14px 18px;border-radius:30px;
+ border:1px solid #d7ad88;background:#2a1220;
+ color:#f9e9e5;font-family:Georgia;font-size:16px;text-align:center;
+ outline:none;margin:14px 0;
+}
+input[type=text]:focus,textarea:focus{border-color:#f2d0a2;box-shadow:0 0 14px #f2d0a244}
+textarea{
+ width:100%;padding:12px;border-radius:14px;
+ border:1px solid #d7ad88;background:#2a1220;
+ color:#f5e4dc;font-family:monospace;font-size:12px;
+ line-height:1.4;resize:none;outline:none;margin:10px 0;
+}
+.step{display:none}
+.question{color:#f0c99c;font-size:18px;line-height:1.6;margin:22px 0 6px}
+.hint{font-size:13px;color:#c9a1ab;line-height:1.6;margin:10px 0}
+.msg{min-height:22px;font-size:14px;color:#ff9fb0;margin:8px 0}
+.shake{animation:shake .45s}
+@keyframes shake{
+ 0%,100%{transform:translateX(0)}
+ 20%{transform:translateX(-8px)}
+ 40%{transform:translateX(8px)}
+ 60%{transform:translateX(-6px)}
+ 80%{transform:translateX(6px)}
+}
+#loading{display:none;margin:35px 0}
+.track{height:5px;background:#492337;border-radius:20px;overflow:hidden;margin:20px 0}
+#progress{height:100%;width:0;background:linear-gradient(90deg,#c17b91,#f2d0a2);transition:width .1s linear}
+#status{font-size:13px;color:#e6bdc9;min-height:20px}
+#letter{
+ display:none;text-align:left;line-height:1.85;
+ color:#f5e4dc;font-size:16px;white-space:pre-wrap;
+ margin-top:28px;position:relative;overflow:visible;
+}
+#signature{text-align:center;color:#e7bd91;margin-top:30px}
+#song{color:#edc9a8;text-align:center;font-style:italic;margin-top:35px;line-height:1.7}
+.hidden{display:none}
+.fade-in{animation:fadeIn 2.5s ease forwards}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.footer{font-size:11px;color:#a98791;margin-top:30px}
+
+/* EFEITO DE CARTA SENDO QUEIMADA (7s) */
+.burning{
+  animation:burnPaper 7s ease-in forwards !important;
+  filter:sepia(1) brightness(1.5) blur(1px);
+  text-shadow:0 0 12px #ff792e,0 0 25px #ff3100;
+  pointer-events:none;
+}
+.burning::after{
+  content:"";
+  position:absolute;
+  left:-5px;right:-5px;top:100%;
+  height:13px;
+  background:linear-gradient(to bottom,transparent,#ffdf91,#ff7b20,#e52d12,transparent);
+  filter:blur(5px);
+  box-shadow:0 0 20px #ff641c;
+  animation:flameRise 7s linear forwards;
+  pointer-events:none;
+}
+@keyframes flameRise{
+  to{top:-15px;opacity:0}
+}
+@keyframes burnPaper{
+  0%{
+    opacity:1;
+    clip-path:polygon(0 0,100% 0,100% 100%,0 100%);
+    filter:sepia(0) brightness(1);
+  }
+  45%{
+    opacity:.9;
+    filter:sepia(1) brightness(1.4) blur(1px);
+  }
+  100%{
+    opacity:0;
+    clip-path:polygon(0 0,100% 0,100% 0,0 0);
+    filter:sepia(1) brightness(2) blur(8px);
+    transform:translateY(-12px) scale(.97);
+  }
+}
+</style>
+</head>
+
+<body>
+<div id="particles"></div>
+
+<main class="container">
+ <div class="rose">🌹</div>
+ <h1>Para Gessica</h1>
+ <div class="subtitle">
+  Minha querida paraense...<br>
+  Se você chegou até aqui, é porque a mensagem de cabeça pra baixo te deu trabalho. 😄
+ </div>
+
+ <div class="date">28 · 11 · 2026</div>
+
+ <p class="subtitle">
+  Nosso primeiro mês juntos.<br>
+  Tudo bem, eu deixei uma saída pra você.
+ </p>
+
+ <!-- ETAPA 1: VERIFICAÇÃO -->
+ <section id="step1" class="step" style="display:block">
+  <div class="question">🔒 Antes de continuar, preciso confirmar que é você.</div>
+  <div class="subtitle">Em qual cidade vamos casar?</div>
+  <input type="text" id="answer" placeholder="Digite a cidade..." autocomplete="off"
+         onkeydown="if(event.key==='Enter')checkAnswer()">
+  <div class="msg" id="answerMsg"></div>
+  <button id="verify" onclick="checkAnswer()">Confirmar identidade</button>
+ </section>
+
+ <!-- ETAPA 2: COPIAR E COLAR O CÓDIGO -->
+ <section id="step2" class="step">
+  <div class="question">✨ Identidade confirmada, Gessica.</div>
+  <div class="hint">
+   O texto de cabeça pra baixo é a chave da sua carta.<br>
+   <strong style="color:#efc89e">1.</strong> Toque em "Copiar texto".<br>
+   <strong style="color:#efc89e">2.</strong> Cole no campo de baixo.<br>
+   <strong style="color:#efc89e">3.</strong> Toque em "Descriptografar".
+  </div>
+  <textarea id="codeBox" rows="6" readonly onclick="this.select()"></textarea>
+  <button class="secondary" id="copyBtn" onclick="copyCode()">📋 Copiar texto</button>
+
+  <textarea id="pasteBox" rows="5" placeholder="Cole o texto aqui..."></textarea>
+  <div class="msg" id="pasteMsg"></div>
+  <button id="start" onclick="startDecode()">❤️ Descriptografar minha carta</button>
+ </section>
+
+ <section id="loading">
+  <div style="color:#e9c49e">Virando as palavras do lado certo...</div>
+  <div class="track"><div id="progress"></div></div>
+  <div id="status">Iniciando protocolo do amor...</div>
+ </section>
+
+ <article id="letter"></article>
+
+ <div id="signature" class="hidden">
+  <div style="font-size:35px">❤️</div>
+  <p>Feliz nosso primeiro mês, meu amor.</p>
+  <p>Que seja apenas o primeiro de muitos.</p>
+  <strong style="color:#efc89e">Com amor, sempre.</strong>
+ </div>
+
+ <div id="song" class="hidden">
+  “Will you still love me when I’m no longer young and beautiful?”
+  <br><br>
+  <span style="font-size:12px">— Young and Beautiful</span>
+ </div>
+
+ <div class="footer">UMA CARTA, UM SENTIMENTO E UMA HISTÓRIA. ♡</div>
+</main>
+
+<script>
+// Carta original (Base64, com acentos).
+const encrypted = "TWluaGEgcXVlcmlkYSwKClBlw6dvIGFwZW5hcyBxdWUgdGVuaGEgcGFjacOqbmNpYSBjb21pZ28uCgpOw6NvIHNvdSBhaW5kYSBvIGhvbWVtIHF1ZSBnb3N0YXJpYSBkZSBzZXIuIE7Do28gdGVuaG8gbyBub21lLCBhIGZvcnR1bmEgb3UgYSBwb3Npw6fDo28gcXVlIHVtIGRpYSBlc3Blcm8gY29ucXVpc3Rhci4gTWFzIHRlbmhvIHNvbmhvcywgZSBlbSB0b2RvcyBlbGVzIGV4aXN0ZSBhIGVzcGVyYW7Dp2EgZGUgdW0gZGlhIHBvZGVyIGVzdGFyIGFvIHNldSBsYWRvIHNlbSBwcmVjaXNhciBtZSBzZW50aXIgcGVxdWVubyBkaWFudGUgZG8gbXVuZG8uCgpOw6NvIG1lIGVzcGVyZSBwZWxvIHF1ZSBzb3UgYWdvcmEuIEVzcGVyZSBwZWxvIHF1ZSBhaW5kYSBwb3NzbyBtZSB0b3JuYXIuCgpWb3UgbHV0YXIsIHZvdSBjb25zdHJ1aXIgbWV1IGNhbWluaG8gZSB2b3UgdHJhbnNmb3JtYXIgY2FkYSBkaWZpY3VsZGFkZSBlbSB1bSBtb3Rpdm8gcGFyYSBjb250aW51YXIuCgpUYWx2ZXogbyB0ZW1wbyBwYXNzZS4gVGFsdmV6IGEgdmlkYSBub3MgbGV2ZSBwb3IgY2FtaW5ob3MgZGlmZXJlbnRlcy4gTWFzLCBzZSBhaW5kYSBob3V2ZXIgdW0gbHVnYXIgcGFyYSBtaW0gZW0gc2V1IGNvcmHDp8OjbywgdW0gZGlhIHZvbHRhcmVpLgoKRSBxdWFuZG8gZXNzZSBkaWEgY2hlZ2FyLCBuw6NvIHNlcmVpIG1haXMgYXF1ZWxlIGhvbWVtIHF1ZSBwYXJ0aXUgcHJvbWV0ZW5kbyB1bSBmdXR1cm8uCgpTZXJlaSBvIGhvbWVtIHF1ZSBjb25zZWd1aXUgY29uc3RydcOtLWxvLgoKQXTDqSBsw6EsIGVzcGVyZSBwb3IgbWltLgoKQ29tIHRvZG8gbyBhbW9yIHF1ZSBhaW5kYSBuw6NvIGNvbnNlZ3VpIHRyYW5zZm9ybWFyIGVtIHJlYWxpZGFkZS4KCuKAnFdpbGwgeW91IHN0aWxsIGxvdmUgbWUgd2hlbiBJ4oCZbSBubyBsb25nZXIgeW91bmcgYW5kIGJlYXV0aWZ1bD/igJ0=";
+
+// Texto de cabeça pra baixo (o mesmo que foi enviado no WhatsApp).
+const flipped = `˙ǝpɐpᴉlɐǝɹ ɯǝ ɹɐɯɹoɟsuɐɹʇ ᴉnƃǝsuoɔ oɐu ɐpuᴉɐ ǝnb ɹoɯɐ o opoʇ ɯoƆ
+
+˙ɯᴉɯ ɹod ǝɹǝdsǝ ʻɐl ǝʇ∀
+
+˙ol-ᴉnɹʇsuoɔ nᴉnƃǝsuoɔ ǝnb ɯǝɯoɥ o ᴉǝɹǝS
+
+˙oɹnʇnɟ ɯn opuǝʇǝɯoɹd nᴉʇɹɐd ǝnb ɯǝɯoɥ ǝlǝnbɐ sᴉɐɯ ᴉǝɹǝs oɐu ʻɹɐƃǝɥɔ ɐᴉp ǝssǝ opuɐnb Ǝ
+
+˙ᴉǝɹɐʇloʌ ɐᴉp ɯn ʻoɐɔɐɹoɔ nǝs ɯǝ ɯᴉɯ ɐɹɐd ɹɐƃnl ɯn ɹǝʌnoɥ ɐpuᴉɐ ǝs ʻsɐW ˙sǝʇuǝɹǝɟᴉp soɥuᴉɯɐɔ ɹod ǝʌǝl sou ɐpᴉʌ ɐ zǝʌlɐ┴ ˙ǝssɐd odɯǝʇ o zǝʌlɐ┴
+
+˙ɹɐnuᴉʇuoɔ ɐɹɐd oʌᴉʇoɯ ɯn ɯǝ ǝpɐplnɔᴉɟᴉp ɐpɐɔ ɹɐɯɹoɟsuɐɹʇ noʌ ǝ oɥuᴉɯɐɔ nǝɯ ɹᴉnɹʇsuoɔ noʌ ʻɹɐʇnl noΛ
+
+˙ɹɐuɹoʇ ǝɯ ossod ɐpuᴉɐ ǝnb olǝd ǝɹǝdsƎ ˙ɐɹoƃɐ nos ǝnb olǝd ǝɹǝdsǝ ǝɯ oɐN
+
+˙opunɯ op ǝʇuɐᴉp ouǝnbǝd ɹᴉʇuǝs ǝɯ ɹɐsᴉɔǝɹd ɯǝs opɐl nǝs oɐ ɹɐʇsǝ ɹǝpod ɐᴉp ɯn ǝp ɐɔuɐɹǝdsǝ ɐ ǝʇsᴉxǝ sǝlǝ sopoʇ ɯǝ ǝ ʻsoɥuos oɥuǝʇ sɐW ˙ɹɐʇsᴉnbuoɔ oɹǝdsǝ ɐᴉp ɯn ǝnb oɐɔᴉsod ɐ no ɐunʇɹoɟ ɐ ʻǝɯou o oɥuǝʇ oɐN ˙ɹǝs ǝp ɐᴉɹɐʇsoƃ ǝnb ɯǝɯoɥ o ɐpuᴉɐ nos oɐN
+
+˙oƃᴉɯoɔ ɐᴉɔuǝᴉɔɐd ɐɥuǝʇ ǝnb sɐuǝdɐ oɔǝԀ
+
+ʻɐpᴉɹǝnb ɐɥuᴉW`;
+
+// ===== CONFIGURAÇÃO =====
+const SECRET_ANSWER     = "manaus"; // resposta da pergunta (sem acento, minúscula)
+const LOADING_STEP_MS   = 60;      // barra: ~6 segundos
+const TYPE_INTERVAL_MS  = 160;     // intervalo entre cada letra (~2,5 min no total)
+const TYPE_CHARS_STEP   = 1;       // letras reveladas por vez
+const BURN_DELAY_MS     = 150000;  // 2min30 para ler antes de queimar
+const BURN_DURATION_MS  = 7000;    // duração da queima (igual ao CSS)
+const HEART_SPAWN_MS    = 1500;    // frequência dos corações
+// ========================
+
+const statusMessages = [
+ "Encontrando a chave da mensagem...",
+ "Virando as palavras do lado certo...",
+ "Organizando palavras do coração...",
+ "Quase lá, Gessica...",
+ "Mensagem desbloqueada ❤️"
+];
+
+const wrongAnswers = [
+ "Hmm... essa não é a resposta. Você é mesmo a Gessica? 👀",
+ "Errou! Pensa direito, a Gessica sabe essa. 😏",
+ "Ainda não... tenta de novo, paraense. 🌹"
+];
+let wrongCount = 0;
+
+function normalize(s){
+ return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+}
+
+function squash(s){
+ return s.replace(/\s+/g,"");
+}
+
+function shake(el){
+ el.classList.remove("shake");
+ void el.offsetWidth;
+ el.classList.add("shake");
+}
+
+function checkAnswer(){
+ const input=document.getElementById("answer");
+ const msg=document.getElementById("answerMsg");
+
+ if(normalize(input.value)===SECRET_ANSWER){
+  document.getElementById("step1").style.display="none";
+  const step2=document.getElementById("step2");
+  document.getElementById("codeBox").value=flipped;
+  step2.style.display="block";
+  step2.classList.add("fade-in");
+ } else {
+  msg.textContent=wrongAnswers[wrongCount % wrongAnswers.length];
+  wrongCount++;
+  shake(input);
+ }
+}
+
+function copyCode(){
+ const box=document.getElementById("codeBox");
+ const btn=document.getElementById("copyBtn");
+
+ const done=()=>{
+  btn.textContent="✅ Texto copiado!";
+  setTimeout(()=>{btn.textContent="📋 Copiar texto";},2500);
+ };
+
+ box.focus();
+ box.select();
+ box.setSelectionRange(0,box.value.length);
+
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(box.value).then(done).catch(()=>{
+   try{ document.execCommand("copy"); done(); }catch(e){}
+  });
+ } else {
+  try{ document.execCommand("copy"); done(); }catch(e){}
+ }
+}
+
+function decodeMessage(){
+ const binary = atob(encrypted);
+ const bytes = Uint8Array.from(binary,c=>c.charCodeAt(0));
+ return new TextDecoder().decode(bytes);
+}
+
+function startDecode(){
+ const pasteBox=document.getElementById("pasteBox");
+ const msg=document.getElementById("pasteMsg");
+ const pasted=squash(pasteBox.value);
+
+ if(!pasted){
+  msg.textContent="Cole o texto no campo acima primeiro. 💌";
+  shake(pasteBox);
+  return;
+ }
+ // aceita se o texto colado contém a mensagem inteira (ignora espaços e quebras de linha)
+ if(!pasted.includes(squash(flipped))){
+  msg.textContent="O texto não confere. Copie tudo, do começo ao fim, e cole de novo.";
+  shake(pasteBox);
+  return;
+ }
+
+ document.getElementById("step2").style.display="none";
+ document.getElementById("loading").style.display="block";
+
+ let progress=0;
+ const bar=document.getElementById("progress");
+ const status=document.getElementById("status");
+
+ const timer=setInterval(()=>{
+  progress+=1;
+  bar.style.width=progress+"%";
+
+  if(progress%20===0){
+   status.textContent=statusMessages[Math.min(progress/20-1,4)];
+  }
+
+  if(progress>=100){
+   clearInterval(timer);
+   setTimeout(revealLetter,700);
+  }
+ },LOADING_STEP_MS);
+}
+
+function revealLetter(){
+ const letter=document.getElementById("letter");
+ const loading=document.getElementById("loading");
+ loading.style.display="none";
+ letter.style.display="block";
+ letter.classList.add("fade-in");
+
+ const text=decodeMessage();
+ const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%&";
+ let index=0;
+
+ const timer=setInterval(()=>{
+  let preview="";
+  for(let i=0;i<text.length;i++){
+   if(i<index) preview+=text[i];
+   else if(text[i]===" "||text[i]==="\n") preview+=text[i];
+   else preview+=chars[Math.floor(Math.random()*chars.length)];
+  }
+  letter.textContent=preview;
+  index+=TYPE_CHARS_STEP;
+
+  if(index>=text.length){
+   clearInterval(timer);
+   letter.textContent=text;
+
+   const signature=document.getElementById("signature");
+   const song=document.getElementById("song");
+   signature.classList.remove("hidden");
+   signature.classList.add("fade-in");
+   setTimeout(()=>{
+    song.classList.remove("hidden");
+    song.classList.add("fade-in");
+   },2500);
+
+   // A carta começa a queimar depois de um tempo para leitura.
+   setTimeout(()=>{
+     const elements=[letter,signature,song];
+     elements.forEach(el=>el.classList.add("burning"));
+     setTimeout(()=>{
+       elements.forEach(el=>el.style.display="none");
+     },BURN_DURATION_MS+100);
+   },BURN_DELAY_MS);
+  }
+ },TYPE_INTERVAL_MS);
+}
+
+// Pequenos corações flutuantes.
+function createHeart(){
+ const el=document.createElement("span");
+ el.className="heart";
+ el.textContent=Math.random()>.5?"♥":"♡";
+ el.style.left=Math.random()*100+"%";
+ el.style.fontSize=(12+Math.random()*17)+"px";
+ el.style.animationDuration=(12+Math.random()*10)+"s";
+ document.getElementById("particles").appendChild(el);
+ setTimeout(()=>el.remove(),23000);
+}
+setInterval(createHeart,HEART_SPAWN_MS);
+</script>
+</body>
+</html>
