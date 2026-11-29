@@ -202,12 +202,16 @@ textarea{
 
 <script>
 // Carta original (Base64, com acentos).
-const encrypted = "TWluaGEgcXVlcmlkYSwKClBlw6dvIGFwZW5hcyBxdWUgdGVuaGEgcGFjacOqbmNpYSBjb21pZ28uCgpOw6NvIHNvdSBhaW5kYSBvIGhvbWVtIHF1ZSBnb3N0YXJpYSBkZSBzZXIuIE7Do28gdGVuaG8gbyBub21lLCBhIGZvcnR1bmEgb3UgYSBwb3Npw6fDo28gcXVlIHVtIGRpYSBlc3Blcm8gY29ucXVpc3Rhci4gTWFzIHRlbmhvIHNvbmhvcywgZSBlbSB0b2RvcyBlbGVzIGV4aXN0ZSBhIGVzcGVyYW7Dp2EgZGUgdW0gZGlhIHBvZGVyIGVzdGFyIGFvIHNldSBsYWRvIHNlbSBwcmVjaXNhciBtZSBzZW50aXIgcGVxdWVubyBkaWFudGUgZG8gbXVuZG8uCgpOw6NvIG1lIGVzcGVyZSBwZWxvIHF1ZSBzb3UgYWdvcmEuIEVzcGVyZSBwZWxvIHF1ZSBhaW5kYSBwb3NzbyBtZSB0b3JuYXIuCgpWb3UgbHV0YXIsIHZvdSBjb25zdHJ1aXIgbWV1IGNhbWluaG8gZSB2b3UgdHJhbnNmb3JtYXIgY2FkYSBkaWZpY3VsZGFkZSBlbSB1bSBtb3Rpdm8gcGFyYSBjb250aW51YXIuCgpUYWx2ZXogbyB0ZW1wbyBwYXNzZS4gVGFsdmV6IGEgdmlkYSBub3MgbGV2ZSBwb3IgY2FtaW5ob3MgZGlmZXJlbnRlcy4gTWFzLCBzZSBhaW5kYSBob3V2ZXIgdW0gbHVnYXIgcGFyYSBtaW0gZW0gc2V1IGNvcmHDp8OjbywgdW0gZGlhIHZvbHRhcmVpLgoKRSBxdWFuZG8gZXNzZSBkaWEgY2hlZ2FyLCBuw6NvIHNlcmVpIG1haXMgYXF1ZWxlIGhvbWVtIHF1ZSBwYXJ0aXUgcHJvbWV0ZW5kbyB1bSBmdXR1cm8uCgpTZXJlaSBvIGhvbWVtIHF1ZSBjb25zZWd1aXUgY29uc3RydcOtLWxvLgoKQXTDqSBsw6EsIGVzcGVyZSBwb3IgbWltLgoKQ29tIHRvZG8gbyBhbW9yIHF1ZSBhaW5kYSBuw6NvIGNvbnNlZ3VpIHRyYW5zZm9ybWFyIGVtIHJlYWxpZGFkZS4KCuKAnFdpbGwgeW91IHN0aWxsIGxvdmUgbWUgd2hlbiBJ4oCZbSBubyBsb25nZXIgeW91bmcgYW5kIGJlYXV0aWZ1bD/igJ0=";
+const encrypted = "TWluaGEgcXVlcmlkYSwKCkFudGVzIGRlIHR1ZG8sIHByZWNpc28gdGUgZGl6ZXIgYWxnbyBxdWUgZ3VhcmRlaSBwb3IgdGVtcG8gZGVtYWlzLgoKSMOhIGFub3MgZXUgY2FycmVnbyBlc3RlIHNlbnRpbWVudG8gZW0gc2lsw6puY2lvLiBDYWRhIG1lbnNhZ2VtIHN1YSwgY2FkYSByaXNhZGEsIGNhZGEgcGVxdWVubyBkZXRhbGhlIGZvaSBmaWNhbmRvIGVtIG1pbSwgYXTDqSBldSBwZXJjZWJlciBxdWUgdm9jw6ogasOhIGVyYSBhIHBlc3NvYSBtYWlzIGltcG9ydGFudGUgZGEgbWluaGEgdmlkYS4KCkV1IGFtbyBvIHF1ZSBhIGdlbnRlIHRlbSBlbSBjb211bTogQmxhY2sgQ2xvdmVyLCBHdWl0YXIgSGVybyBlIHRvZG9zIG9zIG91dHJvcyBqb2dvcyBlbSBxdWUgYSBnZW50ZSBzZSBwZXJkZSBwb3IgaG9yYXMuIEFtbyBhdMOpIGEgbm9zc2EgZGlzcHV0YSBldGVybmEgc29icmUgcXVlbSBqb2dhIG1lbGhvciBjb20gYSBLYWxlYSBubyBNb2JpbGUgTGVnZW5kcy4gVm9jw6ogam9nYSBtdWl0byBiZW0sIG1hcyBldSB2b3UgY29udGludWFyIGRpemVuZG8sIHPDsyBkZSBicmluY2FkZWlyYSwgcXVlIGEgbWluaGEgS2FsZWEgw6kgYSBtZWxob3IuCgpFIGFtbyBhaW5kYSBtYWlzIHZlciB2b2PDqiBub3Mgc2V1cyBjb3NwbGF5cy4gRXUgbsOjbyBmYcOnbyBjb3NwbGF5LCBtYXMgbmluZ3XDqW0gbWUgZGVpeGEgbWFpcyBvcmd1bGhvc28gZG8gcXVlIHRlIHZlciB2aXJhciB1bSBwZXJzb25hZ2VtIGUgYnJpbGhhciBjb21vIHNlIHRpdmVzc2UgbmFzY2lkbyBwcmEgaXNzby4gRSBzaW0sIGV1IHZvdSBjb250aW51YXIgcGVkaW5kbywgZGUgYnJpbmNhZGVpcmEsIHF1ZSB2b2PDqiBmYcOnYSBhIFJ1YnkgTGFkeSBab21iaWUsIGrDoSBxdWUgw6kgYSBSdWJ5IHF1ZSBldSBqb2dvLgoKUGXDp28gYXBlbmFzIHF1ZSB0ZW5oYSBwYWNpw6puY2lhIGNvbWlnby4KCk7Do28gc291IGFpbmRhIG8gaG9tZW0gcXVlIGdvc3RhcmlhIGRlIHNlci4gTsOjbyB0ZW5obyBvIG5vbWUsIGEgZm9ydHVuYSBvdSBhIHBvc2nDp8OjbyBxdWUgdW0gZGlhIGVzcGVybyBjb25xdWlzdGFyLiBNYXMgdGVuaG8gc29uaG9zLCBlIGVtIHRvZG9zIGVsZXMgZXhpc3RlIGEgZXNwZXJhbsOnYSBkZSB1bSBkaWEgcG9kZXIgZXN0YXIgYW8gc2V1IGxhZG8gc2VtIHByZWNpc2FyIG1lIHNlbnRpciBwZXF1ZW5vIGRpYW50ZSBkbyBtdW5kby4KCk7Do28gbWUgZXNwZXJlIHBlbG8gcXVlIHNvdSBhZ29yYS4gRXNwZXJlIHBlbG8gcXVlIGFpbmRhIHBvc3NvIG1lIHRvcm5hci4KClZvdSBsdXRhciwgdm91IGNvbnN0cnVpciBtZXUgY2FtaW5obyBlIHZvdSB0cmFuc2Zvcm1hciBjYWRhIGRpZmljdWxkYWRlIGVtIHVtIG1vdGl2byBwYXJhIGNvbnRpbnVhci4KClRhbHZleiBvIHRlbXBvIHBhc3NlLiBUYWx2ZXogYSB2aWRhIG5vcyBsZXZlIHBvciBjYW1pbmhvcyBkaWZlcmVudGVzLiBNYXMsIHNlIGFpbmRhIGhvdXZlciB1bSBsdWdhciBwYXJhIG1pbSBlbSBzZXUgY29yYcOnw6NvLCB1bSBkaWEgdm9sdGFyZWkuCgpFIHF1YW5kbyBlc3NlIGRpYSBjaGVnYXIsIG7Do28gc2VyZWkgbWFpcyBhcXVlbGUgaG9tZW0gcXVlIHBhcnRpdSBwcm9tZXRlbmRvIHVtIGZ1dHVyby4KClNlcmVpIG8gaG9tZW0gcXVlIGNvbnNlZ3VpdSBjb25zdHJ1w60tbG8uCgpRdWVybyBzZXIgcXVlbSB0ZSBmYXogYSBtdWxoZXIgbWFpcyBmZWxpeiBkbyBtdW5kby4gUXVlcm8gZXN0YXIgbmEgcHJpbWVpcmEgZmlsYSBkZSBjYWRhIGV2ZW50bywgY2FycmVnYXIgc3VhIGJvbHNhLCB0aXJhciBzdWFzIGZvdG9zIGUgb3V2aXIgdm9jw6ogY29udGFyLCBlbXBvbGdhZGEsIGNhZGEgZGV0YWxoZSBkbyBzZXUgcHLDs3hpbW8gcHJvamV0by4gUXVlcm8gc2VyIG8gbHVnYXIgc2VndXJvIHByYSBvbmRlIHZvY8OqIHZvbHRhIGUgbyBwcmltZWlybyBhIGFjcmVkaXRhciBlbSB2b2PDqiBxdWFuZG8gbmluZ3XDqW0gbWFpcyBhY3JlZGl0YXIuCgpFLCBvIHF1YW50byBhbnRlcywgcXVlcm8gZG9ybWlyIGFnYXJyYWRvIGNvbSB2b2PDqiwgc2VtIHRlIHNvbHRhci4KCkF0w6kgbMOhLCBlc3BlcmUgcG9yIG1pbS4KCkNvbSB0b2RvIG8gYW1vciBxdWUgYWluZGEgbsOjbyBjb25zZWd1aSB0cmFuc2Zvcm1hciBlbSByZWFsaWRhZGUuCgrigJxXaWxsIHlvdSBzdGlsbCBsb3ZlIG1lIHdoZW4gSeKAmW0gbm8gbG9uZ2VyIHlvdW5nIGFuZCBiZWF1dGlmdWw/4oCd";
 
 // Texto de cabeça pra baixo (o mesmo que foi enviado no WhatsApp).
 const flipped = `˙ǝpɐpᴉlɐǝɹ ɯǝ ɹɐɯɹoɟsuɐɹʇ ᴉnƃǝsuoɔ oɐu ɐpuᴉɐ ǝnb ɹoɯɐ o opoʇ ɯoƆ
 
 ˙ɯᴉɯ ɹod ǝɹǝdsǝ ʻɐl ǝʇ∀
+
+˙ɹɐʇlos ǝʇ ɯǝs ʻǝɔoʌ ɯoɔ opɐɹɹɐƃɐ ɹᴉɯɹop oɹǝnb ʻsǝʇuɐ oʇuɐnb o ʻƎ
+
+˙ɹɐʇᴉpǝɹɔɐ sᴉɐɯ ɯǝnƃuᴉu opuɐnb ǝɔoʌ ɯǝ ɹɐʇᴉpǝɹɔɐ ɐ oɹᴉǝɯᴉɹd o ǝ ɐʇloʌ ǝɔoʌ ǝpuo ɐɹd oɹnƃǝs ɹɐƃnl o ɹǝs oɹǝnQ ˙oʇǝɾoɹd oɯᴉxoɹd nǝs op ǝɥlɐʇǝp ɐpɐɔ ʻɐpɐƃlodɯǝ ʻɹɐʇuoɔ ǝɔoʌ ɹᴉʌno ǝ soʇoɟ sɐns ɹɐɹᴉʇ ʻɐsloq ɐns ɹɐƃǝɹɹɐɔ ʻoʇuǝʌǝ ɐpɐɔ ǝp ɐlᴉɟ ɐɹᴉǝɯᴉɹd ɐu ɹɐʇsǝ oɹǝnQ ˙opunɯ op zᴉlǝɟ sᴉɐɯ ɹǝɥlnɯ ɐ zɐɟ ǝʇ ɯǝnb ɹǝs oɹǝnQ
 
 ˙ol-ᴉnɹʇsuoɔ nᴉnƃǝsuoɔ ǝnb ɯǝɯoɥ o ᴉǝɹǝS
 
@@ -223,16 +227,24 @@ const flipped = `˙ǝpɐpᴉlɐǝɹ ɯǝ ɹɐɯɹoɟsuɐɹʇ ᴉnƃǝsuoɔ oɐu 
 
 ˙oƃᴉɯoɔ ɐᴉɔuǝᴉɔɐd ɐɥuǝʇ ǝnb sɐuǝdɐ oɔǝԀ
 
+˙oƃoɾ nǝ ǝnb ʎqnɹ ɐ ǝ ǝnb ɐɾ ʻǝᴉqɯoZ ʎpɐ˥ ʎqnɹ ɐ ɐɔɐɟ ǝɔoʌ ǝnb ʻɐɹᴉǝpɐɔuᴉɹq ǝp ʻopuᴉpǝd ɹɐnuᴉʇuoɔ noʌ nǝ ʻɯᴉs Ǝ ˙ossᴉ ɐɹd opᴉɔsɐu ǝssǝʌᴉʇ ǝs oɯoɔ ɹɐɥlᴉɹq ǝ ɯǝƃɐuosɹǝd ɯn ɹɐɹᴉʌ ɹǝʌ ǝʇ ǝnb op osoɥlnƃɹo sᴉɐɯ ɐxᴉǝp ǝɯ ɯǝnƃuᴉu sɐɯ ʻʎɐldsoɔ oɔɐɟ oɐu nƎ ˙sʎɐldsoɔ snǝs sou ǝɔoʌ ɹǝʌ sᴉɐɯ ɐpuᴉɐ oɯɐ Ǝ
+
+˙ɹoɥlǝɯ ɐ ǝ ɐǝlɐʞ ɐɥuᴉɯ ɐ ǝnb ʻɐɹᴉǝpɐɔuᴉɹq ǝp os ʻopuǝzᴉp ɹɐnuᴉʇuoɔ noʌ nǝ sɐɯ ʻɯǝq oʇᴉnɯ ɐƃoɾ ǝɔoΛ ˙spuǝƃǝ˥ ǝlᴉqoW ou ɐǝlɐʞ ɐ ɯoɔ ɹoɥlǝɯ ɐƃoɾ ɯǝnb ǝɹqos ɐuɹǝʇǝ ɐʇndsᴉp ɐssou ɐ ǝʇɐ oɯ∀ ˙sɐɹoɥ ɹod ǝpɹǝd ǝs ǝʇuǝƃ ɐ ǝnb ɯǝ soƃoɾ soɹʇno so sopoʇ ǝ oɹǝH ɹɐʇᴉn⅁ ʻɹǝʌolƆ ʞɔɐlq :ɯnɯoɔ ɯǝʇ ǝʇuǝƃ ɐ ǝnb o oɯɐ nƎ
+
+˙ɐpᴉʌ ɐɥuᴉɯ ɐp ǝʇuɐʇɹodɯᴉ sᴉɐɯ ɐossǝd ɐ ɐɹǝ ɐɾ ǝɔoʌ ǝnb ɹǝqǝɔɹǝd nǝ ǝʇɐ ʻɯᴉɯ ɯǝ opuɐɔᴉɟ ᴉoɟ ǝɥlɐʇǝp ouǝnbǝd ɐpɐɔ ʻɐpɐsᴉɹ ɐpɐɔ ʻɐns ɯǝƃɐsuǝɯ ɐpɐƆ ˙oᴉɔuǝlᴉs ɯǝ oʇuǝɯᴉʇuǝs ǝʇsǝ oƃǝɹɹɐɔ nǝ souɐ ɐH
+
+˙sᴉɐɯǝp odɯǝʇ ɹod ᴉǝpɹɐnƃ ǝnb oƃlɐ ɹǝzᴉp ǝʇ osᴉɔǝɹd ʻopnʇ ǝp sǝʇu∀
+
 ʻɐpᴉɹǝnb ɐɥuᴉW`;
 
 // ===== CONFIGURAÇÃO =====
 const SECRET_ANSWER     = "manaus"; // resposta da pergunta (sem acento, minúscula)
-const LOADING_STEP_MS   = 60;      // barra: ~6 segundos
-const TYPE_INTERVAL_MS  = 160;     // intervalo entre cada letra (~2,5 min no total)
-const TYPE_CHARS_STEP   = 1;       // letras reveladas por vez
-const BURN_DELAY_MS     = 150000;  // 2min30 para ler antes de queimar
-const BURN_DURATION_MS  = 7000;    // duração da queima (igual ao CSS)
-const HEART_SPAWN_MS    = 1500;    // frequência dos corações
+const LOADING_STEP_MS   = 60;       // barra: ~6 segundos
+const TYPE_INTERVAL_MS  = 75;       // intervalo entre cada letra (~2min45 no total)
+const TYPE_CHARS_STEP   = 1;        // letras reveladas por vez
+const BURN_DELAY_MS     = 240000;   // 4 minutos para ler antes de queimar
+const BURN_DURATION_MS  = 7000;     // duração da queima (igual ao CSS)
+const HEART_SPAWN_MS    = 1500;     // frequência dos corações
 // ========================
 
 const statusMessages = [
